@@ -41,7 +41,7 @@
     "@alcalzone/release-script-plugin-manual-review": "^5.2.0",
     "@eslint/eslintrc": "^3.3.5",
     "@eslint/js": "^10.0.1",
-    "@iobroker/testing": "^5.2.2",
+    "@iobroker/testing": "^6.3.4",
     "@types/node": "^22.20.0",
     "eslint": "^10.6.0",
     "globals": "^17.7.0",
